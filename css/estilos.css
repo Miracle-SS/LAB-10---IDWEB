@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Poppins", sans-serif;
+    color: #222;
+    background: #f7f9fc;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  
+  header {
+    background: linear-gradient(90deg, #ff0080, #7928ca, #00b4d8);
+    color: #fff;
+    padding: 1.2rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  header h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, #fff, #ffb6ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+  }
+  
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    transition: all 0.3s ease;
+  }
+  
+  nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    bottom: -4px;
+    left: 0;
+    background: #fff;
+    transition: width 0.3s;
+  }
+  
+  nav a:hover::after,
+  nav a.activo::after {
+    width: 100%;
+  }
+  
+  .hero {
+    background: linear-gradient(135deg, #ff0080, #ff8c00, #7928ca, #00b4d8);
+    background-size: 400% 400%;
+    color: white;
+    text-align: center;
+    padding: 7rem 2rem;
+    animation: gradientMove 8s ease infinite;
+  }
+  
+  @keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  .hero h2 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  }
+  
+  .hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #00b4d8, #48ff9b, #ffb800);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 18px rgba(255, 64, 129, 0.5);
+  }
+  
+  .destacados {
+    padding: 5rem 2rem;
+    text-align: center;
+    background: linear-gradient(135deg, #fceabb, #f8b500);
+    color: #222;
+  }
+  
+  .destacados h3 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: #3a0ca3;
+    margin-bottom: 2rem;
+  }
+  
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+  }
+  
+  .cards article {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border-top: 6px solid transparent;
+  }
+  
+  .cards article:hover {
+    transform: translateY(-10px);
+    border-top: 6px solid #ff0080;
+    box-shadow: 0 10px 25px rgba(255, 64, 129, 0.4);
+  }
+  
+  .cards h4 {
+    color: #ff0080;
+    font-weight: 700;
+    margin-bottom: 0.8rem;
+  }
+  
+  .cards p {
+    color: #444;
+    font-size: 0.95rem;
+  }
+  
+  .lista-servicios {
+    list-style: none;
+    margin-top: 2rem;
+  }
+  
+  .lista-servicios li {
+    background: linear-gradient(90deg, #00b4d8, #48ff9b);
+    color: #fff;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: transform 0.3s;
+  }
+  
+  .lista-servicios li:hover {
+    transform: scale(1.05);
+  }
+  
+  .contenido {
+    max-width: 950px;
+    margin: 4rem auto;
+    padding: 2.5rem;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  }
+  
+  .formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+  
+  .formulario label {
+    font-weight: 600;
+    color: #333;
+  }
+  
+  .formulario input,
+  .formulario textarea {
+    padding: 0.9rem;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+  
+  .formulario input:focus,
+  .formulario textarea:focus {
+    border-color: #ff0080;
+    box-shadow: 0 0 10px rgba(255, 0, 128, 0.3);
+    outline: none;
+  }
+  
+  .formulario button {
+    background: linear-gradient(90deg, #ff0080, #7928ca);
+    border: none;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .formulario button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 6px 20px rgba(123, 47, 247, 0.4);
+  }
+  
+  footer {
+    background: linear-gradient(90deg, #7928ca, #ff0080, #00b4d8);
+    color: white;
+    text-align: center;
+    padding: 1.8rem;
+    margin-top: 4rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  
+  @media (max-width: 768px) {
+    header {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    nav ul {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  
+    .hero h2 {
+      font-size: 2.3rem;
+    }
+  
+    .destacados h3 {
+      font-size: 1.8rem;
+    }
+  } 
